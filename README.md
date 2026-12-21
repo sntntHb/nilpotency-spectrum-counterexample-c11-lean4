@@ -1,6 +1,6 @@
 # Refutation of Conjecture 11 (`c:nilindex`) of arXiv:2610.22248
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20857-purple)](https://github.com/Okidoki9903/unsolved-science)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5006](https://img.shields.io/badge/unsolved--science-PR%20%235006-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5006)
 
 Complete, characteristic-free refutation of **Conjecture 11 (Spectrum of nilpotency indices, `\label{c:nilindex}`)** from:
 
