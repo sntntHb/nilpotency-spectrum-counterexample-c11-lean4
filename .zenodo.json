@@ -1,0 +1,28 @@
+{
+  "title": "Characteristic-Free Refutation of the Nilpotency Index Spectrum Conjecture for Evolution Algebras (Lean 4)",
+  "description": "<p>This work provides a characteristic-free refutation of Conjecture 11 (Spectrum of nilpotency indices; Conjecture 9 in v1) from I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em>, <code>arXiv:2610.22248</code> (October 2026). The conjecture predicted that over an infinite field K, an n-dimensional nilpotent evolution algebra of nilpotency index k + 1 exists iff either k = 2^a (0 ≤ a ≤ n − 1) or k has s₂(k) ≥ 2 nonzero binary digits with ⌊log₂ k⌋ + s₂(k) ≤ n − 1.</p><p>We disprove the \"only if\" direction over every field K (finite or infinite, arbitrary characteristic including char(K) = 2) in every dimension n ≥ 11. At n = 11, we construct an explicit strictly upper triangular evolution algebra E₁₁(K) with structure constants in {−1, 0, 1} whose nilpotency index is 64 = 63 + 1 (A⁶³ ≠ 0, A⁶⁴ = 0; <code>conjecture11_false_dim11</code>), violating the bound since 63 = (111111)₂ is not a power of 2 and ⌊log₂ 63⌋ + s₂(63) = 5 + 6 = 11 &gt; 10. Iterating a general Doubling Lemma d = n − 11 times yields for every n ≥ 11 an n-dimensional counterexample of nilpotency index k + 1 with k = 63 · 2^(n−11), where ⌊log₂ k⌋ + s₂(k) = n &gt; n − 1 (<code>conjecture11_false_all_dim_ge_11</code>, <code>conjecture11_refuted</code>).</p><p>Formalized in <code>NilpotencySpectrumCounterexample.lean</code> (1,262 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only <code>[propext, Classical.choice, Quot.sound]</code>, paired with <code>verify_all.py</code> (exact arithmetic checks over ℚ and 𝔽ₚ). GitHub: https://github.com/sntntHb/nilpotency-spectrum-counterexample-c11-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "nilpotency index",
+    "counterexample",
+    "non-associative algebras",
+    "binary weight",
+    "characteristic-free algebra"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

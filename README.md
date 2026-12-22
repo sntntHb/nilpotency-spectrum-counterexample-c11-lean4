@@ -1,6 +1,6 @@
 # Refutation of Conjecture 11 (`c:nilindex`) of arXiv:2610.22248
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5006](https://img.shields.io/badge/unsolved--science-PR%20%235006-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5006)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5006](https://img.shields.io/badge/unsolved--science-PR%20%235006-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5006) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543033.svg)](https://doi.org/10.5281/zenodo.25543033)
 
 Complete, characteristic-free refutation of **Conjecture 11 (Spectrum of nilpotency indices, `\label{c:nilindex}`)** from:
 
@@ -56,3 +56,9 @@ Over **every field $K$** (finite or infinite, of arbitrary characteristic includ
 lean NilpotencySpectrumCounterexample.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25543033](https://doi.org/10.5281/zenodo.25543033)
+- **Concept DOI (all versions):** [10.5281/zenodo.25543032](https://doi.org/10.5281/zenodo.25543032)
+- **Zenodo Record:** https://zenodo.org/record/25543033
